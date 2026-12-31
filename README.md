@@ -51,7 +51,7 @@ Each world has its own download page. Click the links below, then download **all
 
 **Step 2: Combine the parts into one zip file**
 
-**Windows (open PowerShell or Command Prompt in your Downloads folder):**
+**Windows (open Command Prompt in your Downloads folder; in PowerShell, put `cmd /c ` in front of the command):**
 ```
 # For AOT Helos:
 copy /b AOT-Helos.zip.partaa+AOT-Helos.zip.partab+AOT-Helos.zip.partac AOT-Helos.zip
@@ -76,7 +76,9 @@ cat JoJo-Winds-of-Requiem.zip.part* > JoJo-Winds-of-Requiem.zip
 - **macOS:** `~/Library/Application Support/minecraft/saves/`
 - **Linux:** `~/.minecraft/saves/`
 
-> **Note:** These are **modded** server worlds. You'll need the matching modpack/mods to load them properly. They won't work in vanilla Minecraft.
+> **Note:** These are **modded** server worlds. You'll need the matching modpack/mods to load them properly. They won't work in vanilla Minecraft. The modpack name and Minecraft version are not recorded in this repository.
+
+> **Maintenance:** this archive is not maintained. Downloads are provided as they are.
 
 If you have questions or need help, join the old Discord server for some basic how-to from me: **[Noii's Fortress - #Questions](https://discord.com/channels/1374976925080092773/1375145876053557299)**
 
